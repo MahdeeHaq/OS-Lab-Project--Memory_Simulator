@@ -147,8 +147,6 @@ Belady's anomaly is demonstrated using FIFO. In the tested reference string, pag
 
 &#x20;**Contributors**
 
-* Mahdee Haque (https://github.com/MahdeeHaq)
-* Tarek Ahmed Oyan (https://github.com/Tarek-Oyan27)
-
-
+* \[Mahdee Haque](https://github.com/MahdeeHaq)
+* \[Tarek Ahmed Oyan](https://github.com/Tarek-Oyan27)
 
