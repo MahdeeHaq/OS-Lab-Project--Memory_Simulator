@@ -13,6 +13,7 @@
 #include "../include/fifo.h"
 #include "../include/lru.h"
 #include "../include/optimal.h"
+#include "../include/framesize.h"
 
 using namespace std;
 
@@ -47,6 +48,11 @@ int main(int argc, char* argv[])
     showAlgorithm("FIFO", runFIFO(pages, frameCount));
     showAlgorithm("LRU", runLRU(pages, frameCount));
     showAlgorithm("Optimal", runOptimal(pages, frameCount));
+
+    const int MAX_FRAMES = 6;
+    printFrameSizeTable("FIFO", runFIFO, pages, MAX_FRAMES);
+    printFrameSizeTable("LRU", runLRU, pages, MAX_FRAMES);
+    printFrameSizeTable("Optimal", runOptimal, pages, MAX_FRAMES);
 
     return 0;
 }
