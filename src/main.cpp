@@ -44,9 +44,14 @@ int main(int argc, char* argv[])
         return 1;
 
     // Every algorithm gets the same input and starts fresh
-    showAlgorithm("FIFO", runFIFO(pages, frameCount));
-    showAlgorithm("LRU", runLRU(pages, frameCount));
-    showAlgorithm("Optimal", runOptimal(pages, frameCount));
+Result fifoResult = runFIFO(pages, frameCount);
+Result lruResult = runLRU(pages, frameCount);
+Result optimalResult = runOptimal(pages, frameCount);
 
+showAlgorithm("FIFO", fifoResult);
+showAlgorithm("LRU", lruResult);
+showAlgorithm("Optimal", optimalResult);
+
+printComparisonTable(fifoResult, lruResult, optimalResult);
     return 0;
 }
