@@ -31,14 +31,22 @@ When Optimal has a tie (several pages are never used again), it removes the firs
 
 ## Build
 
-Run these commands from the project root:
+Run these commands from the project root.
+
+With make:
+
+```
+make
+```
+
+Or with g++ directly:
 
 ```
 mkdir -p build
 g++ -std=c++17 -Wall -Wextra -Iinclude src/*.cpp -o build/simulator
 ```
 
-The build should print no warnings.
+Either way, the program is built as `build/simulator`. The build should print no warnings.
 
 ## Run
 
